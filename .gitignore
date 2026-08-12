@@ -1,0 +1,42 @@
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.env
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.log
+*.tmp
+*.bak
+
+# Raw market data dumps — never commit API response files
+data/raw/
+data/ohlcv_*.csv
+data/prices_*.csv
+data/returns_*.csv
+*.parquet
+
+# Backtest result cache (intermediate pickled computation artefacts)
+results/.cache/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

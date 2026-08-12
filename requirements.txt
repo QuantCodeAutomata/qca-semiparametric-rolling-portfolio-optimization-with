@@ -1,0 +1,13 @@
+numpy>=1.26.0
+pandas>=2.2.0
+scipy>=1.14.0
+scikit-learn>=1.5.0
+statsmodels>=0.14.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+yfinance>=0.2.40
+cvxpy>=1.5.0
+pytest>=8.0.0
+quantstats>=0.0.62
+pyportfolioopt>=1.5.5
+skfolio>=0.1.0
